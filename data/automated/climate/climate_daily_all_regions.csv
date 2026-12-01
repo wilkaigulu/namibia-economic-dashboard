@@ -16708,29 +16708,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,22.37,31.64,0.0,khomas,Khomas (Windhoek),Central Highlands
 2026-09-29,23.79,31.97,0.0,khomas,Khomas (Windhoek),Central Highlands
 2026-09-30,24.24,33.76,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-01,24.82,32.88,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-02,23.76,30.78,1.01,khomas,Khomas (Windhoek),Central Highlands
-2026-10-03,21.89,28.34,1.24,khomas,Khomas (Windhoek),Central Highlands
-2026-10-04,20.77,29.48,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-05,21.08,30.7,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-06,22.13,32.44,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-07,24.02,33.94,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-08,25.95,35.12,0.18,khomas,Khomas (Windhoek),Central Highlands
-2026-10-09,26.6,34.51,2.03,khomas,Khomas (Windhoek),Central Highlands
-2026-10-10,25.11,31.07,0.06,khomas,Khomas (Windhoek),Central Highlands
-2026-10-11,25.61,32.75,0.86,khomas,Khomas (Windhoek),Central Highlands
-2026-10-12,23.23,28.58,2.84,khomas,Khomas (Windhoek),Central Highlands
-2026-10-13,23.59,31.68,0.47,khomas,Khomas (Windhoek),Central Highlands
-2026-10-14,23.98,32.92,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-15,25.19,34.7,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-16,28.05,36.59,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-17,27.89,34.95,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-18,22.68,26.7,0.12,khomas,Khomas (Windhoek),Central Highlands
-2026-10-19,23.76,34.52,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-20,24.26,35.27,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-21,25.28,35.88,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-22,26.33,36.15,0.0,khomas,Khomas (Windhoek),Central Highlands
-2026-10-23,27.58,36.85,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-01,22.93,30.82,0.93,khomas,Khomas (Windhoek),Central Highlands
+2026-10-02,22.02,30.03,7.71,khomas,Khomas (Windhoek),Central Highlands
+2026-10-03,18.63,23.93,9.03,khomas,Khomas (Windhoek),Central Highlands
+2026-10-04,18.35,27.3,0.15,khomas,Khomas (Windhoek),Central Highlands
+2026-10-05,18.44,28.01,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-06,19.73,30.49,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-07,21.57,32.11,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-08,23.35,33.46,0.22,khomas,Khomas (Windhoek),Central Highlands
+2026-10-09,24.6,33.44,11.34,khomas,Khomas (Windhoek),Central Highlands
+2026-10-10,22.46,29.43,4.16,khomas,Khomas (Windhoek),Central Highlands
+2026-10-11,23.91,32.09,1.85,khomas,Khomas (Windhoek),Central Highlands
+2026-10-12,21.94,28.3,3.98,khomas,Khomas (Windhoek),Central Highlands
+2026-10-13,22.2,30.22,4.35,khomas,Khomas (Windhoek),Central Highlands
+2026-10-14,22.04,30.89,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-15,22.82,32.57,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-16,24.88,34.15,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-17,24.22,30.39,0.11,khomas,Khomas (Windhoek),Central Highlands
+2026-10-18,23.92,32.17,0.01,khomas,Khomas (Windhoek),Central Highlands
+2026-10-19,21.32,32.56,0.27,khomas,Khomas (Windhoek),Central Highlands
+2026-10-20,21.41,32.89,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-21,22.75,33.65,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-22,23.34,33.61,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-23,25.12,34.69,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-24,26.33,35.24,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-25,26.24,35.79,0.04,khomas,Khomas (Windhoek),Central Highlands
+2026-10-26,24.56,33.99,0.01,khomas,Khomas (Windhoek),Central Highlands
+2026-10-27,23.85,32.99,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-28,25.17,34.41,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-29,26.47,35.57,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-30,26.41,35.24,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-10-31,25.98,34.19,0.41,khomas,Khomas (Windhoek),Central Highlands
+2026-11-01,25.6,32.02,1.02,khomas,Khomas (Windhoek),Central Highlands
+2026-11-02,27.11,36.28,0.01,khomas,Khomas (Windhoek),Central Highlands
+2026-11-03,27.52,37.32,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-04,29.38,38.95,0.08,khomas,Khomas (Windhoek),Central Highlands
+2026-11-05,28.69,37.18,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-06,26.57,36.22,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-07,25.19,35.86,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-08,27.1,36.82,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-09,26.84,36.72,4.18,khomas,Khomas (Windhoek),Central Highlands
+2026-11-10,27.25,35.27,1.35,khomas,Khomas (Windhoek),Central Highlands
+2026-11-11,28.32,36.0,0.01,khomas,Khomas (Windhoek),Central Highlands
+2026-11-12,29.25,37.58,1.14,khomas,Khomas (Windhoek),Central Highlands
+2026-11-13,28.73,36.63,1.35,khomas,Khomas (Windhoek),Central Highlands
+2026-11-14,27.17,35.16,2.5,khomas,Khomas (Windhoek),Central Highlands
+2026-11-15,27.65,35.71,0.13,khomas,Khomas (Windhoek),Central Highlands
+2026-11-16,28.57,36.81,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-17,28.87,36.44,1.69,khomas,Khomas (Windhoek),Central Highlands
+2026-11-18,27.97,33.96,2.31,khomas,Khomas (Windhoek),Central Highlands
+2026-11-19,24.22,29.0,3.79,khomas,Khomas (Windhoek),Central Highlands
+2026-11-20,24.09,30.0,3.47,khomas,Khomas (Windhoek),Central Highlands
+2026-11-21,26.53,34.17,0.16,khomas,Khomas (Windhoek),Central Highlands
+2026-11-22,27.41,34.4,1.39,khomas,Khomas (Windhoek),Central Highlands
+2026-11-23,26.62,35.66,0.0,khomas,Khomas (Windhoek),Central Highlands
+2026-11-24,25.34,34.63,0.0,khomas,Khomas (Windhoek),Central Highlands
 1981-01-01,18.47,21.45,0.0,erongo,Erongo (Walvis Bay),Coastal
 1981-01-02,18.18,21.28,0.0,erongo,Erongo (Walvis Bay),Coastal
 1981-01-03,18.29,22.01,0.0,erongo,Erongo (Walvis Bay),Coastal
@@ -33440,29 +33472,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,14.93,17.76,1.24,erongo,Erongo (Walvis Bay),Coastal
 2026-09-29,15.9,17.71,0.52,erongo,Erongo (Walvis Bay),Coastal
 2026-09-30,16.71,19.42,0.31,erongo,Erongo (Walvis Bay),Coastal
-2026-10-01,14.96,17.37,0.05,erongo,Erongo (Walvis Bay),Coastal
-2026-10-02,15.69,19.73,0.04,erongo,Erongo (Walvis Bay),Coastal
-2026-10-03,15.53,18.06,0.01,erongo,Erongo (Walvis Bay),Coastal
-2026-10-04,14.62,17.1,0.2,erongo,Erongo (Walvis Bay),Coastal
-2026-10-05,14.53,16.57,0.61,erongo,Erongo (Walvis Bay),Coastal
-2026-10-06,14.8,17.45,0.32,erongo,Erongo (Walvis Bay),Coastal
-2026-10-07,14.35,17.44,0.1,erongo,Erongo (Walvis Bay),Coastal
-2026-10-08,14.26,18.48,0.05,erongo,Erongo (Walvis Bay),Coastal
-2026-10-09,15.1,19.08,0.05,erongo,Erongo (Walvis Bay),Coastal
-2026-10-10,16.26,19.7,0.14,erongo,Erongo (Walvis Bay),Coastal
-2026-10-11,16.14,19.68,0.29,erongo,Erongo (Walvis Bay),Coastal
-2026-10-12,15.62,18.84,0.31,erongo,Erongo (Walvis Bay),Coastal
-2026-10-13,15.66,18.74,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-14,16.89,22.04,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-15,19.0,23.91,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-16,16.42,19.74,0.02,erongo,Erongo (Walvis Bay),Coastal
-2026-10-17,15.78,19.41,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-18,15.63,19.07,0.03,erongo,Erongo (Walvis Bay),Coastal
-2026-10-19,15.4,19.14,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-20,14.6,18.39,0.04,erongo,Erongo (Walvis Bay),Coastal
-2026-10-21,15.14,18.9,0.07,erongo,Erongo (Walvis Bay),Coastal
-2026-10-22,16.75,21.48,0.0,erongo,Erongo (Walvis Bay),Coastal
-2026-10-23,17.4,21.7,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-01,16.46,19.63,0.34,erongo,Erongo (Walvis Bay),Coastal
+2026-10-02,15.86,18.05,0.89,erongo,Erongo (Walvis Bay),Coastal
+2026-10-03,15.52,18.36,0.35,erongo,Erongo (Walvis Bay),Coastal
+2026-10-04,14.96,17.96,0.46,erongo,Erongo (Walvis Bay),Coastal
+2026-10-05,15.18,17.5,1.49,erongo,Erongo (Walvis Bay),Coastal
+2026-10-06,15.45,18.37,0.94,erongo,Erongo (Walvis Bay),Coastal
+2026-10-07,14.56,17.05,0.22,erongo,Erongo (Walvis Bay),Coastal
+2026-10-08,14.79,18.29,0.06,erongo,Erongo (Walvis Bay),Coastal
+2026-10-09,15.63,18.96,0.05,erongo,Erongo (Walvis Bay),Coastal
+2026-10-10,18.17,20.72,0.15,erongo,Erongo (Walvis Bay),Coastal
+2026-10-11,17.85,23.65,0.35,erongo,Erongo (Walvis Bay),Coastal
+2026-10-12,16.74,20.7,0.4,erongo,Erongo (Walvis Bay),Coastal
+2026-10-13,16.23,19.6,0.09,erongo,Erongo (Walvis Bay),Coastal
+2026-10-14,17.07,20.56,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-15,18.73,22.09,0.01,erongo,Erongo (Walvis Bay),Coastal
+2026-10-16,17.14,20.2,0.25,erongo,Erongo (Walvis Bay),Coastal
+2026-10-17,17.8,21.95,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-18,15.78,18.04,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-19,14.93,18.54,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-20,14.74,17.31,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-21,15.76,18.99,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-22,17.12,21.58,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-23,18.56,22.54,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-24,17.78,20.91,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-25,16.35,19.58,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-26,16.26,19.44,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-27,15.73,19.2,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-10-28,16.22,20.12,0.04,erongo,Erongo (Walvis Bay),Coastal
+2026-10-29,16.54,19.4,0.29,erongo,Erongo (Walvis Bay),Coastal
+2026-10-30,17.27,19.26,0.02,erongo,Erongo (Walvis Bay),Coastal
+2026-10-31,17.08,20.57,0.05,erongo,Erongo (Walvis Bay),Coastal
+2026-11-01,16.15,19.1,0.02,erongo,Erongo (Walvis Bay),Coastal
+2026-11-02,16.57,20.21,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-11-03,16.49,19.96,0.05,erongo,Erongo (Walvis Bay),Coastal
+2026-11-04,17.22,20.58,0.02,erongo,Erongo (Walvis Bay),Coastal
+2026-11-05,16.67,19.79,0.06,erongo,Erongo (Walvis Bay),Coastal
+2026-11-06,16.39,19.38,0.07,erongo,Erongo (Walvis Bay),Coastal
+2026-11-07,16.4,19.76,0.02,erongo,Erongo (Walvis Bay),Coastal
+2026-11-08,16.64,19.94,0.01,erongo,Erongo (Walvis Bay),Coastal
+2026-11-09,16.06,19.1,0.16,erongo,Erongo (Walvis Bay),Coastal
+2026-11-10,17.01,20.74,0.02,erongo,Erongo (Walvis Bay),Coastal
+2026-11-11,16.52,18.79,0.09,erongo,Erongo (Walvis Bay),Coastal
+2026-11-12,16.91,19.32,0.05,erongo,Erongo (Walvis Bay),Coastal
+2026-11-13,16.51,18.79,0.05,erongo,Erongo (Walvis Bay),Coastal
+2026-11-14,17.03,19.79,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-11-15,16.57,19.28,0.09,erongo,Erongo (Walvis Bay),Coastal
+2026-11-16,16.45,19.2,0.29,erongo,Erongo (Walvis Bay),Coastal
+2026-11-17,16.63,19.51,0.29,erongo,Erongo (Walvis Bay),Coastal
+2026-11-18,16.83,18.25,4.55,erongo,Erongo (Walvis Bay),Coastal
+2026-11-19,19.46,23.28,1.33,erongo,Erongo (Walvis Bay),Coastal
+2026-11-20,18.23,21.39,0.01,erongo,Erongo (Walvis Bay),Coastal
+2026-11-21,17.12,19.95,0.2,erongo,Erongo (Walvis Bay),Coastal
+2026-11-22,17.36,20.56,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-11-23,17.66,21.05,0.0,erongo,Erongo (Walvis Bay),Coastal
+2026-11-24,17.07,19.88,0.09,erongo,Erongo (Walvis Bay),Coastal
 1981-01-01,17.97,19.82,0.0,karas,||Karas (Luderitz),Coastal
 1981-01-02,17.62,20.15,0.0,karas,||Karas (Luderitz),Coastal
 1981-01-03,17.8,20.35,0.0,karas,||Karas (Luderitz),Coastal
@@ -50172,29 +50236,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,15.57,17.71,0.05,karas,||Karas (Luderitz),Coastal
 2026-09-29,15.38,18.46,0.08,karas,||Karas (Luderitz),Coastal
 2026-09-30,15.12,17.33,0.1,karas,||Karas (Luderitz),Coastal
-2026-10-01,13.95,16.55,0.58,karas,||Karas (Luderitz),Coastal
-2026-10-02,14.05,16.6,0.16,karas,||Karas (Luderitz),Coastal
-2026-10-03,14.56,17.13,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-04,14.49,17.19,0.07,karas,||Karas (Luderitz),Coastal
-2026-10-05,14.56,17.47,0.25,karas,||Karas (Luderitz),Coastal
-2026-10-06,14.02,16.33,0.32,karas,||Karas (Luderitz),Coastal
-2026-10-07,14.04,16.77,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-08,14.45,17.1,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-09,15.29,17.98,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-10,15.78,18.37,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-11,16.09,19.09,0.09,karas,||Karas (Luderitz),Coastal
-2026-10-12,14.41,18.56,0.22,karas,||Karas (Luderitz),Coastal
-2026-10-13,15.25,17.39,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-14,14.98,17.49,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-15,15.73,18.46,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-16,15.86,18.46,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-17,15.54,18.0,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-18,15.19,17.48,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-19,14.97,17.96,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-20,14.99,17.23,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-21,15.13,17.85,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-22,16.1,18.93,0.0,karas,||Karas (Luderitz),Coastal
-2026-10-23,18.34,21.52,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-01,14.9,17.98,0.96,karas,||Karas (Luderitz),Coastal
+2026-10-02,14.54,17.07,0.18,karas,||Karas (Luderitz),Coastal
+2026-10-03,14.81,17.64,0.02,karas,||Karas (Luderitz),Coastal
+2026-10-04,14.79,17.51,0.42,karas,||Karas (Luderitz),Coastal
+2026-10-05,15.76,17.43,1.44,karas,||Karas (Luderitz),Coastal
+2026-10-06,14.63,16.83,0.94,karas,||Karas (Luderitz),Coastal
+2026-10-07,13.69,16.0,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-08,13.83,16.6,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-09,14.44,17.17,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-10,15.36,17.74,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-11,16.26,19.55,0.39,karas,||Karas (Luderitz),Coastal
+2026-10-12,15.28,17.84,1.27,karas,||Karas (Luderitz),Coastal
+2026-10-13,15.01,17.67,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-14,14.95,17.33,0.09,karas,||Karas (Luderitz),Coastal
+2026-10-15,15.3,18.37,0.04,karas,||Karas (Luderitz),Coastal
+2026-10-16,15.41,17.88,0.08,karas,||Karas (Luderitz),Coastal
+2026-10-17,15.81,18.44,0.1,karas,||Karas (Luderitz),Coastal
+2026-10-18,14.95,17.06,0.04,karas,||Karas (Luderitz),Coastal
+2026-10-19,14.91,18.72,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-20,15.15,17.29,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-21,15.3,17.87,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-22,16.21,18.81,0.02,karas,||Karas (Luderitz),Coastal
+2026-10-23,17.72,21.15,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-24,17.66,22.14,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-25,16.41,18.89,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-26,16.37,19.36,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-27,15.16,18.04,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-28,15.66,18.35,0.0,karas,||Karas (Luderitz),Coastal
+2026-10-29,16.78,20.14,0.54,karas,||Karas (Luderitz),Coastal
+2026-10-30,16.02,18.17,0.54,karas,||Karas (Luderitz),Coastal
+2026-10-31,16.05,18.08,0.07,karas,||Karas (Luderitz),Coastal
+2026-11-01,16.85,19.6,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-02,16.26,18.76,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-03,16.03,18.69,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-04,16.76,19.41,0.27,karas,||Karas (Luderitz),Coastal
+2026-11-05,14.8,17.63,0.38,karas,||Karas (Luderitz),Coastal
+2026-11-06,15.85,18.49,0.19,karas,||Karas (Luderitz),Coastal
+2026-11-07,16.33,18.69,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-08,16.72,20.11,0.04,karas,||Karas (Luderitz),Coastal
+2026-11-09,15.97,18.99,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-10,15.96,18.39,0.08,karas,||Karas (Luderitz),Coastal
+2026-11-11,18.2,20.68,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-12,17.28,19.56,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-13,16.74,20.31,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-14,16.1,18.1,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-15,15.66,17.84,0.04,karas,||Karas (Luderitz),Coastal
+2026-11-16,16.43,19.26,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-17,16.86,19.67,0.18,karas,||Karas (Luderitz),Coastal
+2026-11-18,16.27,18.56,0.66,karas,||Karas (Luderitz),Coastal
+2026-11-19,16.7,19.35,0.24,karas,||Karas (Luderitz),Coastal
+2026-11-20,17.12,19.54,0.01,karas,||Karas (Luderitz),Coastal
+2026-11-21,16.61,18.76,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-22,16.61,18.97,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-23,16.07,18.22,0.0,karas,||Karas (Luderitz),Coastal
+2026-11-24,16.75,20.18,0.0,karas,||Karas (Luderitz),Coastal
 1981-01-01,28.12,37.67,0.0,hardap,Hardap (Mariental),Southern
 1981-01-02,28.08,36.79,0.0,hardap,Hardap (Mariental),Southern
 1981-01-03,26.62,35.44,0.0,hardap,Hardap (Mariental),Southern
@@ -66904,29 +67000,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,22.39,32.78,0.0,hardap,Hardap (Mariental),Southern
 2026-09-29,24.6,35.32,0.0,hardap,Hardap (Mariental),Southern
 2026-09-30,24.23,33.53,0.0,hardap,Hardap (Mariental),Southern
-2026-10-01,25.59,32.7,0.16,hardap,Hardap (Mariental),Southern
-2026-10-02,26.09,33.64,0.99,hardap,Hardap (Mariental),Southern
-2026-10-03,24.1,29.97,0.76,hardap,Hardap (Mariental),Southern
-2026-10-04,21.75,29.13,0.0,hardap,Hardap (Mariental),Southern
-2026-10-05,23.03,30.87,0.0,hardap,Hardap (Mariental),Southern
-2026-10-06,24.31,32.33,0.0,hardap,Hardap (Mariental),Southern
-2026-10-07,25.0,33.94,0.0,hardap,Hardap (Mariental),Southern
-2026-10-08,27.81,36.91,0.0,hardap,Hardap (Mariental),Southern
-2026-10-09,29.65,37.68,1.6,hardap,Hardap (Mariental),Southern
-2026-10-10,28.54,33.32,0.28,hardap,Hardap (Mariental),Southern
-2026-10-11,29.74,36.74,0.43,hardap,Hardap (Mariental),Southern
-2026-10-12,26.67,30.52,0.99,hardap,Hardap (Mariental),Southern
-2026-10-13,26.47,33.08,1.1,hardap,Hardap (Mariental),Southern
-2026-10-14,27.16,35.21,0.0,hardap,Hardap (Mariental),Southern
-2026-10-15,27.05,35.99,0.0,hardap,Hardap (Mariental),Southern
-2026-10-16,29.48,38.36,0.0,hardap,Hardap (Mariental),Southern
-2026-10-17,28.98,36.86,0.03,hardap,Hardap (Mariental),Southern
-2026-10-18,27.8,32.04,0.55,hardap,Hardap (Mariental),Southern
-2026-10-19,21.59,29.23,0.0,hardap,Hardap (Mariental),Southern
-2026-10-20,24.28,35.08,0.0,hardap,Hardap (Mariental),Southern
-2026-10-21,26.22,35.78,0.0,hardap,Hardap (Mariental),Southern
-2026-10-22,26.73,35.31,0.0,hardap,Hardap (Mariental),Southern
-2026-10-23,27.61,36.37,0.0,hardap,Hardap (Mariental),Southern
+2026-10-01,25.15,33.06,0.68,hardap,Hardap (Mariental),Southern
+2026-10-02,25.35,34.06,3.51,hardap,Hardap (Mariental),Southern
+2026-10-03,21.94,28.48,3.19,hardap,Hardap (Mariental),Southern
+2026-10-04,19.71,27.39,0.12,hardap,Hardap (Mariental),Southern
+2026-10-05,20.73,28.71,0.0,hardap,Hardap (Mariental),Southern
+2026-10-06,22.92,32.14,0.0,hardap,Hardap (Mariental),Southern
+2026-10-07,23.24,34.52,0.0,hardap,Hardap (Mariental),Southern
+2026-10-08,26.18,36.98,0.0,hardap,Hardap (Mariental),Southern
+2026-10-09,28.02,37.79,2.84,hardap,Hardap (Mariental),Southern
+2026-10-10,26.82,34.86,0.86,hardap,Hardap (Mariental),Southern
+2026-10-11,26.93,35.48,0.82,hardap,Hardap (Mariental),Southern
+2026-10-12,24.9,32.1,2.63,hardap,Hardap (Mariental),Southern
+2026-10-13,25.27,32.08,3.11,hardap,Hardap (Mariental),Southern
+2026-10-14,25.53,33.84,0.0,hardap,Hardap (Mariental),Southern
+2026-10-15,25.27,35.52,0.0,hardap,Hardap (Mariental),Southern
+2026-10-16,27.01,37.66,0.01,hardap,Hardap (Mariental),Southern
+2026-10-17,27.65,36.47,0.25,hardap,Hardap (Mariental),Southern
+2026-10-18,26.38,36.28,2.94,hardap,Hardap (Mariental),Southern
+2026-10-19,19.51,28.04,0.01,hardap,Hardap (Mariental),Southern
+2026-10-20,22.18,34.2,0.0,hardap,Hardap (Mariental),Southern
+2026-10-21,25.36,36.54,0.0,hardap,Hardap (Mariental),Southern
+2026-10-22,25.09,34.5,0.0,hardap,Hardap (Mariental),Southern
+2026-10-23,26.36,36.12,0.0,hardap,Hardap (Mariental),Southern
+2026-10-24,27.84,38.11,0.0,hardap,Hardap (Mariental),Southern
+2026-10-25,29.9,40.24,0.04,hardap,Hardap (Mariental),Southern
+2026-10-26,27.67,37.92,0.0,hardap,Hardap (Mariental),Southern
+2026-10-27,25.57,35.17,0.0,hardap,Hardap (Mariental),Southern
+2026-10-28,25.91,36.08,0.0,hardap,Hardap (Mariental),Southern
+2026-10-29,27.82,38.34,0.0,hardap,Hardap (Mariental),Southern
+2026-10-30,28.68,38.71,0.0,hardap,Hardap (Mariental),Southern
+2026-10-31,30.49,38.45,0.25,hardap,Hardap (Mariental),Southern
+2026-11-01,27.9,33.78,0.16,hardap,Hardap (Mariental),Southern
+2026-11-02,30.04,38.72,0.02,hardap,Hardap (Mariental),Southern
+2026-11-03,30.35,39.26,0.0,hardap,Hardap (Mariental),Southern
+2026-11-04,31.69,40.44,0.0,hardap,Hardap (Mariental),Southern
+2026-11-05,32.03,40.74,0.0,hardap,Hardap (Mariental),Southern
+2026-11-06,29.04,37.94,0.0,hardap,Hardap (Mariental),Southern
+2026-11-07,25.88,34.31,0.0,hardap,Hardap (Mariental),Southern
+2026-11-08,27.31,36.17,0.0,hardap,Hardap (Mariental),Southern
+2026-11-09,30.69,39.64,0.48,hardap,Hardap (Mariental),Southern
+2026-11-10,31.95,39.11,0.16,hardap,Hardap (Mariental),Southern
+2026-11-11,32.2,39.87,0.0,hardap,Hardap (Mariental),Southern
+2026-11-12,32.34,41.22,0.0,hardap,Hardap (Mariental),Southern
+2026-11-13,32.05,40.17,0.3,hardap,Hardap (Mariental),Southern
+2026-11-14,31.91,39.13,1.06,hardap,Hardap (Mariental),Southern
+2026-11-15,32.28,39.09,0.0,hardap,Hardap (Mariental),Southern
+2026-11-16,30.59,38.62,0.0,hardap,Hardap (Mariental),Southern
+2026-11-17,31.79,39.98,0.0,hardap,Hardap (Mariental),Southern
+2026-11-18,32.19,39.9,0.24,hardap,Hardap (Mariental),Southern
+2026-11-19,27.51,29.74,1.8,hardap,Hardap (Mariental),Southern
+2026-11-20,29.11,34.68,1.51,hardap,Hardap (Mariental),Southern
+2026-11-21,30.79,37.8,0.06,hardap,Hardap (Mariental),Southern
+2026-11-22,31.45,39.19,0.0,hardap,Hardap (Mariental),Southern
+2026-11-23,30.89,38.77,0.0,hardap,Hardap (Mariental),Southern
+2026-11-24,27.89,35.55,0.0,hardap,Hardap (Mariental),Southern
 1981-01-01,26.94,36.86,0.32,omaheke,Omaheke (Gobabis),Eastern
 1981-01-02,27.83,35.77,0.09,omaheke,Omaheke (Gobabis),Eastern
 1981-01-03,25.45,33.27,0.0,omaheke,Omaheke (Gobabis),Eastern
@@ -83636,29 +83764,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,23.58,34.61,0.0,omaheke,Omaheke (Gobabis),Eastern
 2026-09-29,25.34,34.57,0.0,omaheke,Omaheke (Gobabis),Eastern
 2026-09-30,24.19,33.12,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-01,23.53,30.78,0.15,omaheke,Omaheke (Gobabis),Eastern
-2026-10-02,23.27,30.49,0.24,omaheke,Omaheke (Gobabis),Eastern
-2026-10-03,23.0,30.59,2.43,omaheke,Omaheke (Gobabis),Eastern
-2026-10-04,21.72,27.91,1.74,omaheke,Omaheke (Gobabis),Eastern
-2026-10-05,22.24,31.0,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-06,23.92,32.89,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-07,26.0,34.66,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-08,27.99,36.29,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-09,27.81,34.7,0.52,omaheke,Omaheke (Gobabis),Eastern
-2026-10-10,26.88,33.32,0.43,omaheke,Omaheke (Gobabis),Eastern
-2026-10-11,26.9,34.5,0.08,omaheke,Omaheke (Gobabis),Eastern
-2026-10-12,27.1,34.28,1.19,omaheke,Omaheke (Gobabis),Eastern
-2026-10-13,24.58,31.01,2.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-14,25.57,33.96,0.04,omaheke,Omaheke (Gobabis),Eastern
-2026-10-15,26.61,35.03,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-16,28.58,36.71,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-17,28.11,34.32,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-18,28.15,36.07,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-19,24.76,32.3,0.46,omaheke,Omaheke (Gobabis),Eastern
-2026-10-20,25.39,37.0,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-21,26.61,36.46,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-22,26.66,35.98,0.0,omaheke,Omaheke (Gobabis),Eastern
-2026-10-23,27.27,36.36,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-01,23.64,30.58,0.9,omaheke,Omaheke (Gobabis),Eastern
+2026-10-02,22.44,30.27,1.23,omaheke,Omaheke (Gobabis),Eastern
+2026-10-03,20.44,26.17,11.52,omaheke,Omaheke (Gobabis),Eastern
+2026-10-04,19.56,27.61,7.59,omaheke,Omaheke (Gobabis),Eastern
+2026-10-05,19.89,28.68,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-06,22.33,31.38,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-07,24.66,33.91,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-08,26.41,35.32,0.06,omaheke,Omaheke (Gobabis),Eastern
+2026-10-09,26.04,32.42,2.91,omaheke,Omaheke (Gobabis),Eastern
+2026-10-10,24.86,32.54,1.61,omaheke,Omaheke (Gobabis),Eastern
+2026-10-11,24.83,32.0,0.49,omaheke,Omaheke (Gobabis),Eastern
+2026-10-12,23.56,30.29,3.94,omaheke,Omaheke (Gobabis),Eastern
+2026-10-13,22.76,29.84,6.12,omaheke,Omaheke (Gobabis),Eastern
+2026-10-14,24.34,32.42,0.2,omaheke,Omaheke (Gobabis),Eastern
+2026-10-15,24.43,33.45,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-16,27.0,35.99,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-17,26.18,32.02,0.01,omaheke,Omaheke (Gobabis),Eastern
+2026-10-18,26.75,34.02,0.31,omaheke,Omaheke (Gobabis),Eastern
+2026-10-19,21.28,30.27,4.33,omaheke,Omaheke (Gobabis),Eastern
+2026-10-20,21.95,34.73,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-21,23.63,34.92,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-22,23.93,33.99,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-23,25.21,35.3,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-24,25.99,35.91,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-25,28.3,37.54,0.16,omaheke,Omaheke (Gobabis),Eastern
+2026-10-26,27.76,35.58,0.07,omaheke,Omaheke (Gobabis),Eastern
+2026-10-27,26.2,34.86,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-28,26.05,35.61,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-29,27.49,37.46,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-30,28.58,37.63,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-10-31,29.06,36.98,0.07,omaheke,Omaheke (Gobabis),Eastern
+2026-11-01,27.93,34.24,2.09,omaheke,Omaheke (Gobabis),Eastern
+2026-11-02,29.59,37.18,2.27,omaheke,Omaheke (Gobabis),Eastern
+2026-11-03,30.7,38.04,1.06,omaheke,Omaheke (Gobabis),Eastern
+2026-11-04,31.55,39.1,1.77,omaheke,Omaheke (Gobabis),Eastern
+2026-11-05,30.52,36.28,1.39,omaheke,Omaheke (Gobabis),Eastern
+2026-11-06,29.58,37.43,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-11-07,27.8,36.05,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-11-08,28.31,36.7,0.46,omaheke,Omaheke (Gobabis),Eastern
+2026-11-09,29.8,37.2,2.03,omaheke,Omaheke (Gobabis),Eastern
+2026-11-10,28.2,35.59,1.06,omaheke,Omaheke (Gobabis),Eastern
+2026-11-11,29.39,37.23,0.0,omaheke,Omaheke (Gobabis),Eastern
+2026-11-12,30.61,38.82,0.02,omaheke,Omaheke (Gobabis),Eastern
+2026-11-13,30.85,39.03,1.82,omaheke,Omaheke (Gobabis),Eastern
+2026-11-14,27.93,32.66,0.59,omaheke,Omaheke (Gobabis),Eastern
+2026-11-15,28.56,34.98,0.22,omaheke,Omaheke (Gobabis),Eastern
+2026-11-16,29.5,37.96,1.76,omaheke,Omaheke (Gobabis),Eastern
+2026-11-17,30.04,36.85,1.41,omaheke,Omaheke (Gobabis),Eastern
+2026-11-18,30.09,37.02,0.68,omaheke,Omaheke (Gobabis),Eastern
+2026-11-19,27.3,33.0,5.73,omaheke,Omaheke (Gobabis),Eastern
+2026-11-20,24.96,30.18,6.89,omaheke,Omaheke (Gobabis),Eastern
+2026-11-21,27.38,34.86,2.82,omaheke,Omaheke (Gobabis),Eastern
+2026-11-22,28.72,35.55,2.12,omaheke,Omaheke (Gobabis),Eastern
+2026-11-23,29.02,36.02,1.26,omaheke,Omaheke (Gobabis),Eastern
+2026-11-24,27.72,35.35,0.0,omaheke,Omaheke (Gobabis),Eastern
 1981-01-01,26.28,35.79,1.03,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
 1981-01-02,25.87,35.02,0.53,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
 1981-01-03,25.16,33.63,0.16,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
@@ -100368,29 +100528,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,24.75,35.38,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
 2026-09-29,25.85,35.32,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
 2026-09-30,26.06,35.42,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-01,26.54,33.29,0.41,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-02,23.12,28.71,0.49,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-03,24.62,32.75,1.06,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-04,24.32,32.77,0.07,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-05,23.65,34.32,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-06,23.98,34.31,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-07,26.45,36.47,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-08,28.03,37.09,0.88,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-09,28.26,35.88,3.27,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-10,26.35,32.23,0.26,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-11,27.35,33.92,0.78,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-12,26.58,33.77,2.99,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-13,26.16,33.73,0.38,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-14,27.23,35.54,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-15,28.31,36.9,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-16,29.72,38.14,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-17,29.55,37.33,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-18,28.51,35.69,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-19,27.8,37.73,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-20,28.08,38.42,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-21,28.98,38.6,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-22,29.2,38.77,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
-2026-10-23,29.96,38.88,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-01,25.65,32.54,1.86,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-02,24.3,31.16,2.11,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-03,23.61,30.75,5.22,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-04,21.85,30.44,0.45,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-05,20.42,31.48,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-06,21.37,32.96,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-07,24.44,34.88,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-08,26.29,36.58,1.34,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-09,27.21,35.0,3.45,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-10,24.95,32.93,0.77,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-11,26.15,34.28,0.28,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-12,25.67,32.89,4.47,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-13,24.45,32.16,2.3,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-14,24.97,33.56,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-15,25.53,34.63,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-16,27.58,36.76,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-17,27.36,34.32,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-18,27.11,34.58,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-19,26.14,36.36,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-20,26.11,37.06,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-21,26.65,37.33,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-22,26.97,37.59,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-23,27.76,37.58,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-24,28.5,38.13,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-25,27.92,37.81,0.09,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-26,29.1,37.21,0.01,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-27,27.8,36.63,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-28,28.24,37.09,0.04,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-29,28.32,37.32,0.26,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-30,28.04,37.11,0.6,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-10-31,28.12,37.06,0.28,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-01,28.57,35.57,1.66,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-02,29.58,36.87,1.63,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-03,30.7,38.9,0.31,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-04,31.19,39.19,1.36,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-05,29.66,33.91,0.25,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-06,29.93,38.64,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-07,28.64,38.42,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-08,30.11,39.43,0.24,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-09,29.46,36.16,1.5,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-10,27.49,32.02,0.76,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-11,28.63,36.36,0.01,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-12,29.43,37.96,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-13,29.75,39.42,0.94,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-14,28.89,36.06,1.04,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-15,28.7,35.32,0.34,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-16,30.21,38.06,0.65,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-17,30.42,36.69,0.92,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-18,29.08,35.96,2.27,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-19,26.33,33.16,4.76,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-20,26.26,33.2,5.23,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-21,26.89,33.51,5.99,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-22,27.3,33.97,7.06,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-23,26.39,31.18,5.39,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
+2026-11-24,27.44,35.99,0.0,otjozondjupa,Otjozondjupa (Otjiwarongo),Central North
 1981-01-01,25.83,33.45,2.75,kunene,Kunene (Opuwo),North West
 1981-01-02,23.07,28.34,0.56,kunene,Kunene (Opuwo),North West
 1981-01-03,25.25,35.34,0.09,kunene,Kunene (Opuwo),North West
@@ -117100,29 +117292,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,25.93,36.53,0.0,kunene,Kunene (Opuwo),North West
 2026-09-29,25.6,36.21,0.0,kunene,Kunene (Opuwo),North West
 2026-09-30,27.02,37.95,0.0,kunene,Kunene (Opuwo),North West
-2026-10-01,28.25,37.47,0.11,kunene,Kunene (Opuwo),North West
-2026-10-02,28.36,35.36,1.95,kunene,Kunene (Opuwo),North West
-2026-10-03,27.65,35.76,0.18,kunene,Kunene (Opuwo),North West
-2026-10-04,26.12,34.76,0.0,kunene,Kunene (Opuwo),North West
-2026-10-05,25.37,35.05,0.0,kunene,Kunene (Opuwo),North West
-2026-10-06,24.36,34.9,0.0,kunene,Kunene (Opuwo),North West
-2026-10-07,26.01,36.82,0.0,kunene,Kunene (Opuwo),North West
-2026-10-08,28.53,38.75,0.0,kunene,Kunene (Opuwo),North West
-2026-10-09,29.63,38.7,0.78,kunene,Kunene (Opuwo),North West
-2026-10-10,29.09,35.89,1.08,kunene,Kunene (Opuwo),North West
-2026-10-11,28.36,35.24,0.14,kunene,Kunene (Opuwo),North West
-2026-10-12,27.16,35.67,0.05,kunene,Kunene (Opuwo),North West
-2026-10-13,28.27,37.13,0.0,kunene,Kunene (Opuwo),North West
-2026-10-14,29.82,38.09,0.0,kunene,Kunene (Opuwo),North West
-2026-10-15,29.59,38.71,0.0,kunene,Kunene (Opuwo),North West
-2026-10-16,29.74,38.88,0.0,kunene,Kunene (Opuwo),North West
-2026-10-17,29.28,36.77,0.0,kunene,Kunene (Opuwo),North West
-2026-10-18,27.32,32.17,0.0,kunene,Kunene (Opuwo),North West
-2026-10-19,28.18,38.36,0.0,kunene,Kunene (Opuwo),North West
-2026-10-20,28.75,39.28,0.0,kunene,Kunene (Opuwo),North West
-2026-10-21,29.43,39.93,0.0,kunene,Kunene (Opuwo),North West
-2026-10-22,29.47,39.07,0.0,kunene,Kunene (Opuwo),North West
-2026-10-23,30.78,40.61,0.0,kunene,Kunene (Opuwo),North West
+2026-10-01,28.13,37.15,0.56,kunene,Kunene (Opuwo),North West
+2026-10-02,26.53,32.73,7.05,kunene,Kunene (Opuwo),North West
+2026-10-03,25.81,33.76,0.11,kunene,Kunene (Opuwo),North West
+2026-10-04,24.79,34.14,0.0,kunene,Kunene (Opuwo),North West
+2026-10-05,23.8,34.7,0.0,kunene,Kunene (Opuwo),North West
+2026-10-06,22.55,34.35,0.0,kunene,Kunene (Opuwo),North West
+2026-10-07,25.05,35.91,0.0,kunene,Kunene (Opuwo),North West
+2026-10-08,27.39,37.9,0.0,kunene,Kunene (Opuwo),North West
+2026-10-09,28.97,37.42,0.02,kunene,Kunene (Opuwo),North West
+2026-10-10,28.58,34.74,0.03,kunene,Kunene (Opuwo),North West
+2026-10-11,29.26,37.23,0.01,kunene,Kunene (Opuwo),North West
+2026-10-12,27.0,35.62,0.0,kunene,Kunene (Opuwo),North West
+2026-10-13,28.01,36.72,0.0,kunene,Kunene (Opuwo),North West
+2026-10-14,29.08,37.34,0.0,kunene,Kunene (Opuwo),North West
+2026-10-15,29.01,37.95,0.0,kunene,Kunene (Opuwo),North West
+2026-10-16,30.37,39.43,0.0,kunene,Kunene (Opuwo),North West
+2026-10-17,29.86,38.35,0.0,kunene,Kunene (Opuwo),North West
+2026-10-18,28.88,37.27,0.0,kunene,Kunene (Opuwo),North West
+2026-10-19,28.13,37.84,0.0,kunene,Kunene (Opuwo),North West
+2026-10-20,29.23,39.44,0.0,kunene,Kunene (Opuwo),North West
+2026-10-21,29.66,39.48,0.0,kunene,Kunene (Opuwo),North West
+2026-10-22,30.01,39.95,0.0,kunene,Kunene (Opuwo),North West
+2026-10-23,31.07,40.53,0.0,kunene,Kunene (Opuwo),North West
+2026-10-24,31.74,40.8,0.0,kunene,Kunene (Opuwo),North West
+2026-10-25,30.17,39.83,0.08,kunene,Kunene (Opuwo),North West
+2026-10-26,28.05,36.15,0.04,kunene,Kunene (Opuwo),North West
+2026-10-27,29.02,38.24,0.0,kunene,Kunene (Opuwo),North West
+2026-10-28,29.26,39.52,0.0,kunene,Kunene (Opuwo),North West
+2026-10-29,28.16,38.01,0.0,kunene,Kunene (Opuwo),North West
+2026-10-30,28.87,36.59,0.07,kunene,Kunene (Opuwo),North West
+2026-10-31,28.35,35.51,1.02,kunene,Kunene (Opuwo),North West
+2026-11-01,28.85,35.8,0.0,kunene,Kunene (Opuwo),North West
+2026-11-02,29.51,39.01,0.0,kunene,Kunene (Opuwo),North West
+2026-11-03,29.94,40.12,0.0,kunene,Kunene (Opuwo),North West
+2026-11-04,29.68,40.28,0.0,kunene,Kunene (Opuwo),North West
+2026-11-05,28.23,37.44,0.0,kunene,Kunene (Opuwo),North West
+2026-11-06,28.98,39.66,0.0,kunene,Kunene (Opuwo),North West
+2026-11-07,28.12,38.59,0.0,kunene,Kunene (Opuwo),North West
+2026-11-08,28.34,39.19,0.0,kunene,Kunene (Opuwo),North West
+2026-11-09,28.58,39.54,0.0,kunene,Kunene (Opuwo),North West
+2026-11-10,28.91,37.18,1.24,kunene,Kunene (Opuwo),North West
+2026-11-11,25.99,29.31,1.87,kunene,Kunene (Opuwo),North West
+2026-11-12,26.86,34.63,1.26,kunene,Kunene (Opuwo),North West
+2026-11-13,27.14,36.56,0.01,kunene,Kunene (Opuwo),North West
+2026-11-14,27.41,37.7,0.0,kunene,Kunene (Opuwo),North West
+2026-11-15,28.01,39.26,0.0,kunene,Kunene (Opuwo),North West
+2026-11-16,29.0,39.66,0.0,kunene,Kunene (Opuwo),North West
+2026-11-17,30.2,39.95,0.74,kunene,Kunene (Opuwo),North West
+2026-11-18,29.41,37.29,3.99,kunene,Kunene (Opuwo),North West
+2026-11-19,28.51,35.55,1.12,kunene,Kunene (Opuwo),North West
+2026-11-20,26.97,34.95,6.19,kunene,Kunene (Opuwo),North West
+2026-11-21,27.6,35.05,2.93,kunene,Kunene (Opuwo),North West
+2026-11-22,28.57,35.63,2.65,kunene,Kunene (Opuwo),North West
+2026-11-23,28.57,36.12,1.67,kunene,Kunene (Opuwo),North West
+2026-11-24,29.12,37.55,0.09,kunene,Kunene (Opuwo),North West
 1981-01-01,28.2,36.19,1.15,oshana,Oshana (Oshakati),North Central
 1981-01-02,26.86,32.92,0.51,oshana,Oshana (Oshakati),North Central
 1981-01-03,28.07,36.22,0.18,oshana,Oshana (Oshakati),North Central
@@ -133832,29 +134056,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,27.09,36.64,0.0,oshana,Oshana (Oshakati),North Central
 2026-09-29,27.13,36.25,0.0,oshana,Oshana (Oshakati),North Central
 2026-09-30,28.37,37.62,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-01,29.11,35.43,0.42,oshana,Oshana (Oshakati),North Central
-2026-10-02,27.74,33.83,0.33,oshana,Oshana (Oshakati),North Central
-2026-10-03,28.48,35.57,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-04,28.45,35.47,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-05,27.79,36.43,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-06,26.13,34.82,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-07,27.56,36.58,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-08,29.4,38.87,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-09,30.28,37.38,0.84,oshana,Oshana (Oshakati),North Central
-2026-10-10,30.75,37.85,0.76,oshana,Oshana (Oshakati),North Central
-2026-10-11,28.63,32.7,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-12,30.2,36.59,0.01,oshana,Oshana (Oshakati),North Central
-2026-10-13,29.94,36.34,0.09,oshana,Oshana (Oshakati),North Central
-2026-10-14,30.78,37.81,0.01,oshana,Oshana (Oshakati),North Central
-2026-10-15,31.73,39.41,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-16,32.2,38.69,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-17,31.84,38.64,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-18,32.21,39.8,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-19,30.38,37.93,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-20,31.2,40.0,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-21,31.45,40.28,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-22,31.67,40.88,0.0,oshana,Oshana (Oshakati),North Central
-2026-10-23,32.55,41.58,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-01,28.3,36.49,2.76,oshana,Oshana (Oshakati),North Central
+2026-10-02,26.29,32.12,0.83,oshana,Oshana (Oshakati),North Central
+2026-10-03,26.9,33.99,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-04,26.72,35.38,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-05,25.55,35.76,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-06,23.8,34.61,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-07,25.98,35.63,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-08,28.17,37.93,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-09,29.89,38.29,0.43,oshana,Oshana (Oshakati),North Central
+2026-10-10,30.22,37.03,0.41,oshana,Oshana (Oshakati),North Central
+2026-10-11,30.01,37.93,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-12,29.32,35.4,0.07,oshana,Oshana (Oshakati),North Central
+2026-10-13,28.84,36.31,0.14,oshana,Oshana (Oshakati),North Central
+2026-10-14,29.33,37.26,0.01,oshana,Oshana (Oshakati),North Central
+2026-10-15,29.71,38.15,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-16,30.98,39.6,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-17,30.9,39.14,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-18,30.99,38.87,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-19,29.98,38.29,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-20,29.58,38.78,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-21,30.19,39.17,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-22,30.03,39.92,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-23,31.0,40.72,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-24,31.54,41.05,0.02,oshana,Oshana (Oshakati),North Central
+2026-10-25,31.69,39.91,0.11,oshana,Oshana (Oshakati),North Central
+2026-10-26,30.71,38.04,0.16,oshana,Oshana (Oshakati),North Central
+2026-10-27,30.52,37.61,0.0,oshana,Oshana (Oshakati),North Central
+2026-10-28,30.83,39.22,0.08,oshana,Oshana (Oshakati),North Central
+2026-10-29,31.34,38.38,0.32,oshana,Oshana (Oshakati),North Central
+2026-10-30,31.04,36.81,0.78,oshana,Oshana (Oshakati),North Central
+2026-10-31,30.78,35.82,0.95,oshana,Oshana (Oshakati),North Central
+2026-11-01,31.32,37.44,0.14,oshana,Oshana (Oshakati),North Central
+2026-11-02,32.38,39.25,0.14,oshana,Oshana (Oshakati),North Central
+2026-11-03,33.29,40.43,0.87,oshana,Oshana (Oshakati),North Central
+2026-11-04,33.17,40.07,0.55,oshana,Oshana (Oshakati),North Central
+2026-11-05,32.67,40.23,0.16,oshana,Oshana (Oshakati),North Central
+2026-11-06,30.11,36.14,0.4,oshana,Oshana (Oshakati),North Central
+2026-11-07,30.49,38.62,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-08,30.75,39.05,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-09,30.6,37.57,0.84,oshana,Oshana (Oshakati),North Central
+2026-11-10,30.85,36.19,1.7,oshana,Oshana (Oshakati),North Central
+2026-11-11,27.57,30.79,2.96,oshana,Oshana (Oshakati),North Central
+2026-11-12,29.83,37.11,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-13,30.54,37.86,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-14,30.76,38.62,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-15,30.86,39.06,0.0,oshana,Oshana (Oshakati),North Central
+2026-11-16,32.66,40.66,0.2,oshana,Oshana (Oshakati),North Central
+2026-11-17,33.24,39.27,0.84,oshana,Oshana (Oshakati),North Central
+2026-11-18,30.32,35.04,3.27,oshana,Oshana (Oshakati),North Central
+2026-11-19,29.23,35.31,3.37,oshana,Oshana (Oshakati),North Central
+2026-11-20,28.62,33.71,4.74,oshana,Oshana (Oshakati),North Central
+2026-11-21,30.16,35.86,2.71,oshana,Oshana (Oshakati),North Central
+2026-11-22,30.84,35.73,4.05,oshana,Oshana (Oshakati),North Central
+2026-11-23,29.89,34.66,4.28,oshana,Oshana (Oshakati),North Central
+2026-11-24,30.94,36.9,0.22,oshana,Oshana (Oshakati),North Central
 1981-01-01,25.24,29.74,1.68,kavango_east,Kavango East (Rundu),North East
 1981-01-02,25.8,32.38,17.63,kavango_east,Kavango East (Rundu),North East
 1981-01-03,25.26,30.93,5.81,kavango_east,Kavango East (Rundu),North East
@@ -150564,29 +150820,61 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,29.86,38.78,0.0,kavango_east,Kavango East (Rundu),North East
 2026-09-29,30.15,38.02,0.05,kavango_east,Kavango East (Rundu),North East
 2026-09-30,29.5,36.73,0.07,kavango_east,Kavango East (Rundu),North East
-2026-10-01,25.86,31.56,0.25,kavango_east,Kavango East (Rundu),North East
-2026-10-02,23.68,31.23,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-03,25.03,33.06,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-04,28.07,35.9,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-05,28.74,36.11,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-06,28.97,38.42,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-07,29.8,38.68,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-08,30.44,38.28,0.01,kavango_east,Kavango East (Rundu),North East
-2026-10-09,29.68,36.67,0.14,kavango_east,Kavango East (Rundu),North East
-2026-10-10,29.66,36.96,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-11,28.82,34.97,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-12,29.86,37.34,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-13,29.94,37.25,0.32,kavango_east,Kavango East (Rundu),North East
-2026-10-14,30.85,37.81,0.53,kavango_east,Kavango East (Rundu),North East
-2026-10-15,31.8,39.68,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-16,31.48,38.99,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-17,30.81,38.55,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-18,30.25,39.02,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-19,31.75,40.09,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-20,31.05,39.48,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-21,33.4,41.92,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-22,33.67,42.42,0.0,kavango_east,Kavango East (Rundu),North East
-2026-10-23,32.19,39.14,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-01,27.91,33.67,1.04,kavango_east,Kavango East (Rundu),North East
+2026-10-02,24.31,31.77,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-03,24.83,33.65,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-04,27.39,36.28,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-05,28.31,37.09,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-06,28.19,37.94,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-07,28.92,38.13,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-08,30.77,38.58,0.03,kavango_east,Kavango East (Rundu),North East
+2026-10-09,30.69,37.7,0.5,kavango_east,Kavango East (Rundu),North East
+2026-10-10,29.77,37.64,0.01,kavango_east,Kavango East (Rundu),North East
+2026-10-11,29.64,37.0,0.23,kavango_east,Kavango East (Rundu),North East
+2026-10-12,30.25,37.47,1.01,kavango_east,Kavango East (Rundu),North East
+2026-10-13,30.71,37.95,0.74,kavango_east,Kavango East (Rundu),North East
+2026-10-14,30.08,37.44,0.64,kavango_east,Kavango East (Rundu),North East
+2026-10-15,31.2,39.71,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-16,30.99,38.49,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-17,30.51,39.15,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-18,30.39,39.17,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-19,31.09,39.75,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-20,30.32,39.5,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-21,31.86,40.67,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-22,31.53,41.34,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-23,31.5,40.92,0.0,kavango_east,Kavango East (Rundu),North East
+2026-10-24,32.26,40.43,0.21,kavango_east,Kavango East (Rundu),North East
+2026-10-25,32.01,40.08,0.09,kavango_east,Kavango East (Rundu),North East
+2026-10-26,32.3,39.65,0.16,kavango_east,Kavango East (Rundu),North East
+2026-10-27,32.38,39.3,0.22,kavango_east,Kavango East (Rundu),North East
+2026-10-28,31.09,38.27,0.06,kavango_east,Kavango East (Rundu),North East
+2026-10-29,31.96,40.34,0.15,kavango_east,Kavango East (Rundu),North East
+2026-10-30,32.65,39.8,0.07,kavango_east,Kavango East (Rundu),North East
+2026-10-31,31.46,38.71,0.2,kavango_east,Kavango East (Rundu),North East
+2026-11-01,31.76,39.06,0.84,kavango_east,Kavango East (Rundu),North East
+2026-11-02,31.71,39.24,0.18,kavango_east,Kavango East (Rundu),North East
+2026-11-03,32.78,41.1,0.0,kavango_east,Kavango East (Rundu),North East
+2026-11-04,33.46,41.47,0.0,kavango_east,Kavango East (Rundu),North East
+2026-11-05,31.93,38.38,0.26,kavango_east,Kavango East (Rundu),North East
+2026-11-06,31.75,39.34,1.24,kavango_east,Kavango East (Rundu),North East
+2026-11-07,31.59,38.43,1.11,kavango_east,Kavango East (Rundu),North East
+2026-11-08,30.86,36.24,2.08,kavango_east,Kavango East (Rundu),North East
+2026-11-09,27.53,32.36,2.4,kavango_east,Kavango East (Rundu),North East
+2026-11-10,29.43,36.12,1.1,kavango_east,Kavango East (Rundu),North East
+2026-11-11,30.27,37.17,0.03,kavango_east,Kavango East (Rundu),North East
+2026-11-12,30.64,38.96,0.0,kavango_east,Kavango East (Rundu),North East
+2026-11-13,31.83,40.54,0.0,kavango_east,Kavango East (Rundu),North East
+2026-11-14,33.32,40.77,0.31,kavango_east,Kavango East (Rundu),North East
+2026-11-15,31.71,38.64,1.08,kavango_east,Kavango East (Rundu),North East
+2026-11-16,30.97,37.36,0.45,kavango_east,Kavango East (Rundu),North East
+2026-11-17,31.18,38.19,0.16,kavango_east,Kavango East (Rundu),North East
+2026-11-18,28.65,35.28,0.76,kavango_east,Kavango East (Rundu),North East
+2026-11-19,23.86,28.28,2.37,kavango_east,Kavango East (Rundu),North East
+2026-11-20,26.61,32.75,4.73,kavango_east,Kavango East (Rundu),North East
+2026-11-21,28.15,33.32,2.63,kavango_east,Kavango East (Rundu),North East
+2026-11-22,29.81,36.28,4.67,kavango_east,Kavango East (Rundu),North East
+2026-11-23,25.38,28.23,6.75,kavango_east,Kavango East (Rundu),North East
+2026-11-24,28.67,35.97,0.17,kavango_east,Kavango East (Rundu),North East
 1981-01-01,25.89,31.85,0.0,zambezi,Zambezi (Katima Mulilo),North East
 1981-01-02,25.75,33.01,0.06,zambezi,Zambezi (Katima Mulilo),North East
 1981-01-03,25.36,31.46,2.19,zambezi,Zambezi (Katima Mulilo),North East
@@ -167296,26 +167584,58 @@ date,t2m,t2m_max,precip_mm,region,region_name,zone
 2026-09-28,30.95,40.67,0.0,zambezi,Zambezi (Katima Mulilo),North East
 2026-09-29,30.96,38.6,0.0,zambezi,Zambezi (Katima Mulilo),North East
 2026-09-30,28.94,35.14,0.23,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-01,24.68,30.69,0.31,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-02,22.39,29.61,0.02,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-03,23.51,31.29,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-04,25.65,34.21,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-05,27.55,35.34,0.22,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-06,27.32,34.14,0.25,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-07,28.46,36.39,1.79,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-08,29.75,37.17,1.2,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-09,29.33,36.27,0.44,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-10,29.36,36.88,0.11,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-11,28.99,36.95,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-12,28.22,36.88,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-13,29.17,38.46,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-14,29.75,39.03,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-15,30.64,39.01,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-16,30.0,38.22,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-17,29.57,38.1,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-18,30.4,39.09,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-19,31.21,40.11,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-20,32.13,40.36,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-21,31.78,41.35,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-22,33.56,42.48,0.0,zambezi,Zambezi (Katima Mulilo),North East
-2026-10-23,33.72,42.28,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-01,25.16,29.67,0.83,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-02,22.37,29.98,0.09,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-03,23.56,32.17,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-04,26.31,35.43,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-05,28.38,36.93,0.72,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-06,30.1,37.05,0.52,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-07,30.65,38.68,2.64,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-08,29.84,37.05,0.14,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-09,29.99,37.04,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-10,29.81,37.61,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-11,28.94,37.12,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-12,28.23,37.89,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-13,29.29,39.2,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-14,29.9,39.58,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-15,30.51,39.4,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-16,30.24,38.57,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-17,29.27,38.54,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-18,29.85,39.33,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-19,32.1,41.0,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-20,32.09,41.03,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-21,31.65,41.31,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-22,32.99,42.73,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-23,32.96,42.64,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-24,32.89,40.54,1.79,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-25,32.04,39.88,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-26,31.42,40.37,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-27,32.5,41.33,0.11,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-28,33.58,40.95,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-29,33.35,40.83,0.01,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-30,32.17,39.05,0.01,zambezi,Zambezi (Katima Mulilo),North East
+2026-10-31,32.17,39.54,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-01,31.42,39.84,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-02,32.16,40.66,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-03,32.18,40.96,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-04,33.07,41.39,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-05,32.89,40.74,0.27,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-06,33.66,41.72,0.01,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-07,32.87,39.71,1.15,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-08,30.93,37.06,4.64,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-09,28.15,33.32,1.38,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-10,29.33,37.09,0.08,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-11,29.08,36.33,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-12,31.02,39.64,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-13,31.24,40.17,0.0,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-14,31.85,40.02,0.04,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-15,32.55,39.24,1.45,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-16,31.19,38.48,3.61,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-17,30.41,36.77,3.59,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-18,28.45,34.43,1.62,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-19,28.09,33.39,1.32,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-20,28.58,34.55,1.52,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-21,30.29,36.34,3.31,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-22,30.13,36.87,7.04,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-23,26.99,31.09,4.14,zambezi,Zambezi (Katima Mulilo),North East
+2026-11-24,27.96,33.86,6.91,zambezi,Zambezi (Katima Mulilo),North East

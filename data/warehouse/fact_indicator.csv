@@ -573,6 +573,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,CLIMATE_RISK_INDEX,0.5106563211496339,z_score,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,CLIMATE_RISK_INDEX,0.4230360825376982,z_score,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,CLIMATE_RISK_INDEX,0.2588532410600145,z_score,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,CLIMATE_RISK_INDEX,0.4682735099970369,z_score,monthly,Climate,NASA POWER / derived,False
 1990-01-01,1990,1,1,CO2_PER_CAPITA,0.911850773714802,tco2e,annual,Climate,World Bank,False
 1991-01-01,1991,1,1,CO2_PER_CAPITA,0.802721511297719,tco2e,annual,Climate,World Bank,False
 1992-01-01,1992,1,1,CO2_PER_CAPITA,0.848067708554309,tco2e,annual,Climate,World Bank,False
@@ -1196,6 +1197,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,DROUGHT_SCORE,0.0074339906565483,z_score,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,DROUGHT_SCORE,0.0074363178460197,z_score,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,DROUGHT_SCORE,0.0072060008974333,z_score,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,DROUGHT_SCORE,0.0064921015979575,z_score,monthly,Climate,NASA POWER / derived,False
 1992-01-01,1992,1,1,ELECTRICITY_ACCESS,26.4,percent,annual,Energy,World Bank,False
 1993-01-01,1993,1,1,ELECTRICITY_ACCESS,27.0,percent,annual,Energy,World Bank,False
 1994-01-01,1994,1,1,ELECTRICITY_ACCESS,28.9325885772705,percent,annual,Energy,World Bank,False
@@ -2162,6 +2164,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,RAINFALL_MONTHLY,0.432,mm,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,RAINFALL_MONTHLY,0.214,mm,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,RAINFALL_MONTHLY,5.675,mm,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,RAINFALL_MONTHLY,17.275,mm,monthly,Climate,NASA POWER / derived,False
 1981-01-01,1981,1,1,RAIN_PCT_NORMAL,64.37083885505227,percent,monthly,Climate,NASA POWER / derived,False
 1981-02-01,1981,2,1,RAIN_PCT_NORMAL,90.83345314738769,percent,monthly,Climate,NASA POWER / derived,False
 1981-03-01,1981,3,1,RAIN_PCT_NORMAL,80.89679755297202,percent,monthly,Climate,NASA POWER / derived,False
@@ -2527,6 +2530,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-03-01,2026,3,1,RAIN_PCT_NORMAL,118.75187189031172,percent,monthly,Climate,NASA POWER / derived,False
 2026-04-01,2026,4,2,RAIN_PCT_NORMAL,161.33368229306203,percent,monthly,Climate,NASA POWER / derived,False
 2026-05-01,2026,5,2,RAIN_PCT_NORMAL,277.84428047102006,percent,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,RAIN_PCT_NORMAL,134.0435577067004,percent,monthly,Climate,NASA POWER / derived,False
 1991-01-01,1991,1,1,RENEWABLE_ELEC,95.1763858891289,percent,annual,Energy,World Bank,False
 1992-01-01,1992,1,1,RENEWABLE_ELEC,98.2051282051282,percent,annual,Energy,World Bank,False
 1993-01-01,1993,1,1,RENEWABLE_ELEC,82.8620394173093,percent,annual,Energy,World Bank,False
@@ -3187,6 +3191,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,SPI_12,1.1490180411868942,z_score,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,SPI_12,0.8144921720065659,z_score,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,SPI_12,0.8654375715931433,z_score,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,SPI_12,0.9155820996554588,z_score,monthly,Climate,NASA POWER / derived,False
 1981-03-01,1981,3,1,SPI_3,-0.1762431121276239,z_score,monthly,Climate,NASA POWER / derived,False
 1981-04-01,1981,4,2,SPI_3,-0.1725171873417113,z_score,monthly,Climate,NASA POWER / derived,False
 1981-05-01,1981,5,2,SPI_3,-0.3776649997080993,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3195,7 +3200,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1981-08-01,1981,8,3,SPI_3,0.334455622383521,z_score,monthly,Climate,NASA POWER / derived,False
 1981-09-01,1981,9,3,SPI_3,-0.0276367261928824,z_score,monthly,Climate,NASA POWER / derived,False
 1981-10-01,1981,10,4,SPI_3,-0.6738377862576639,z_score,monthly,Climate,NASA POWER / derived,False
-1981-11-01,1981,11,4,SPI_3,-0.8654345652583325,z_score,monthly,Climate,NASA POWER / derived,False
+1981-11-01,1981,11,4,SPI_3,-0.8654345652583324,z_score,monthly,Climate,NASA POWER / derived,False
 1981-12-01,1981,12,4,SPI_3,-1.5249441285849985,z_score,monthly,Climate,NASA POWER / derived,False
 1982-01-01,1982,1,1,SPI_3,-1.1553068175428105,z_score,monthly,Climate,NASA POWER / derived,False
 1982-02-01,1982,2,1,SPI_3,0.1245312295506259,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3207,7 +3212,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1982-08-01,1982,8,3,SPI_3,0.4377488193631061,z_score,monthly,Climate,NASA POWER / derived,False
 1982-09-01,1982,9,3,SPI_3,0.6704237498236706,z_score,monthly,Climate,NASA POWER / derived,False
 1982-10-01,1982,10,4,SPI_3,0.1672620700357385,z_score,monthly,Climate,NASA POWER / derived,False
-1982-11-01,1982,11,4,SPI_3,0.1837768139339927,z_score,monthly,Climate,NASA POWER / derived,False
+1982-11-01,1982,11,4,SPI_3,0.1837768139339926,z_score,monthly,Climate,NASA POWER / derived,False
 1982-12-01,1982,12,4,SPI_3,0.1072445706410627,z_score,monthly,Climate,NASA POWER / derived,False
 1983-01-01,1983,1,1,SPI_3,-0.0543594024386971,z_score,monthly,Climate,NASA POWER / derived,False
 1983-02-01,1983,2,1,SPI_3,-0.5619739705842679,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3219,7 +3224,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1983-08-01,1983,8,3,SPI_3,1.329787385254296,z_score,monthly,Climate,NASA POWER / derived,False
 1983-09-01,1983,9,3,SPI_3,-0.7553648948333842,z_score,monthly,Climate,NASA POWER / derived,False
 1983-10-01,1983,10,4,SPI_3,-0.1970896634222984,z_score,monthly,Climate,NASA POWER / derived,False
-1983-11-01,1983,11,4,SPI_3,0.1254776122854493,z_score,monthly,Climate,NASA POWER / derived,False
+1983-11-01,1983,11,4,SPI_3,0.1254776122854492,z_score,monthly,Climate,NASA POWER / derived,False
 1983-12-01,1983,12,4,SPI_3,0.7893904824341812,z_score,monthly,Climate,NASA POWER / derived,False
 1984-01-01,1984,1,1,SPI_3,-0.0226815102922772,z_score,monthly,Climate,NASA POWER / derived,False
 1984-02-01,1984,2,1,SPI_3,-0.2734785771348381,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3231,7 +3236,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1984-08-01,1984,8,3,SPI_3,-0.3789224587176935,z_score,monthly,Climate,NASA POWER / derived,False
 1984-09-01,1984,9,3,SPI_3,-0.7281665452482159,z_score,monthly,Climate,NASA POWER / derived,False
 1984-10-01,1984,10,4,SPI_3,0.0501325716443616,z_score,monthly,Climate,NASA POWER / derived,False
-1984-11-01,1984,11,4,SPI_3,0.303944140800478,z_score,monthly,Climate,NASA POWER / derived,False
+1984-11-01,1984,11,4,SPI_3,0.3039441408004779,z_score,monthly,Climate,NASA POWER / derived,False
 1984-12-01,1984,12,4,SPI_3,-0.3796512395037842,z_score,monthly,Climate,NASA POWER / derived,False
 1985-01-01,1985,1,1,SPI_3,-0.1492599632216009,z_score,monthly,Climate,NASA POWER / derived,False
 1985-02-01,1985,2,1,SPI_3,-0.1442612927428181,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3243,7 +3248,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1985-08-01,1985,8,3,SPI_3,-1.12055061179645,z_score,monthly,Climate,NASA POWER / derived,False
 1985-09-01,1985,9,3,SPI_3,-0.901270211124116,z_score,monthly,Climate,NASA POWER / derived,False
 1985-10-01,1985,10,4,SPI_3,-0.0249703776896443,z_score,monthly,Climate,NASA POWER / derived,False
-1985-11-01,1985,11,4,SPI_3,-0.1177471777681954,z_score,monthly,Climate,NASA POWER / derived,False
+1985-11-01,1985,11,4,SPI_3,-0.1177471777681955,z_score,monthly,Climate,NASA POWER / derived,False
 1985-12-01,1985,12,4,SPI_3,0.0385776914833106,z_score,monthly,Climate,NASA POWER / derived,False
 1986-01-01,1986,1,1,SPI_3,-0.086718301189121,z_score,monthly,Climate,NASA POWER / derived,False
 1986-02-01,1986,2,1,SPI_3,-0.0459713422793089,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3255,7 +3260,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1986-08-01,1986,8,3,SPI_3,0.1472104423602059,z_score,monthly,Climate,NASA POWER / derived,False
 1986-09-01,1986,9,3,SPI_3,1.1298853223888978,z_score,monthly,Climate,NASA POWER / derived,False
 1986-10-01,1986,10,4,SPI_3,1.6760478477992735,z_score,monthly,Climate,NASA POWER / derived,False
-1986-11-01,1986,11,4,SPI_3,0.8901386767932091,z_score,monthly,Climate,NASA POWER / derived,False
+1986-11-01,1986,11,4,SPI_3,0.890138676793209,z_score,monthly,Climate,NASA POWER / derived,False
 1986-12-01,1986,12,4,SPI_3,0.3206662276027155,z_score,monthly,Climate,NASA POWER / derived,False
 1987-01-01,1987,1,1,SPI_3,-0.8203854910183326,z_score,monthly,Climate,NASA POWER / derived,False
 1987-02-01,1987,2,1,SPI_3,0.2283739509883904,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3279,7 +3284,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1988-08-01,1988,8,3,SPI_3,-0.1600224501727493,z_score,monthly,Climate,NASA POWER / derived,False
 1988-09-01,1988,9,3,SPI_3,-0.4141974546761854,z_score,monthly,Climate,NASA POWER / derived,False
 1988-10-01,1988,10,4,SPI_3,-0.5334826144030325,z_score,monthly,Climate,NASA POWER / derived,False
-1988-11-01,1988,11,4,SPI_3,-0.4688090070900508,z_score,monthly,Climate,NASA POWER / derived,False
+1988-11-01,1988,11,4,SPI_3,-0.4688090070900507,z_score,monthly,Climate,NASA POWER / derived,False
 1988-12-01,1988,12,4,SPI_3,0.1535226446111646,z_score,monthly,Climate,NASA POWER / derived,False
 1989-01-01,1989,1,1,SPI_3,0.4039148977539696,z_score,monthly,Climate,NASA POWER / derived,False
 1989-02-01,1989,2,1,SPI_3,0.7787118867434597,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3303,7 +3308,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1990-08-01,1990,8,3,SPI_3,-0.1334188170530592,z_score,monthly,Climate,NASA POWER / derived,False
 1990-09-01,1990,9,3,SPI_3,-0.6384025791236418,z_score,monthly,Climate,NASA POWER / derived,False
 1990-10-01,1990,10,4,SPI_3,-0.4020817858649875,z_score,monthly,Climate,NASA POWER / derived,False
-1990-11-01,1990,11,4,SPI_3,-0.5106091512012785,z_score,monthly,Climate,NASA POWER / derived,False
+1990-11-01,1990,11,4,SPI_3,-0.5106091512012784,z_score,monthly,Climate,NASA POWER / derived,False
 1990-12-01,1990,12,4,SPI_3,-0.3385338985437876,z_score,monthly,Climate,NASA POWER / derived,False
 1991-01-01,1991,1,1,SPI_3,0.1444116983795091,z_score,monthly,Climate,NASA POWER / derived,False
 1991-02-01,1991,2,1,SPI_3,0.227864023699034,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3315,7 +3320,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1991-08-01,1991,8,3,SPI_3,-0.3930551272825236,z_score,monthly,Climate,NASA POWER / derived,False
 1991-09-01,1991,9,3,SPI_3,0.996886833133516,z_score,monthly,Climate,NASA POWER / derived,False
 1991-10-01,1991,10,4,SPI_3,0.5264111427153377,z_score,monthly,Climate,NASA POWER / derived,False
-1991-11-01,1991,11,4,SPI_3,0.4037390508283329,z_score,monthly,Climate,NASA POWER / derived,False
+1991-11-01,1991,11,4,SPI_3,0.4037390508283328,z_score,monthly,Climate,NASA POWER / derived,False
 1991-12-01,1991,12,4,SPI_3,0.5094584344656287,z_score,monthly,Climate,NASA POWER / derived,False
 1992-01-01,1992,1,1,SPI_3,-0.0212245159753488,z_score,monthly,Climate,NASA POWER / derived,False
 1992-02-01,1992,2,1,SPI_3,-0.4381347530622973,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3327,7 +3332,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1992-08-01,1992,8,3,SPI_3,0.5387838448248063,z_score,monthly,Climate,NASA POWER / derived,False
 1992-09-01,1992,9,3,SPI_3,0.225517716041097,z_score,monthly,Climate,NASA POWER / derived,False
 1992-10-01,1992,10,4,SPI_3,-0.2670016721248042,z_score,monthly,Climate,NASA POWER / derived,False
-1992-11-01,1992,11,4,SPI_3,-0.7719534191960332,z_score,monthly,Climate,NASA POWER / derived,False
+1992-11-01,1992,11,4,SPI_3,-0.7719534191960331,z_score,monthly,Climate,NASA POWER / derived,False
 1992-12-01,1992,12,4,SPI_3,-0.9264821339645914,z_score,monthly,Climate,NASA POWER / derived,False
 1993-01-01,1993,1,1,SPI_3,-0.7992790237817424,z_score,monthly,Climate,NASA POWER / derived,False
 1993-02-01,1993,2,1,SPI_3,-0.0588229293180793,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3339,7 +3344,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1993-08-01,1993,8,3,SPI_3,0.1815578775142917,z_score,monthly,Climate,NASA POWER / derived,False
 1993-09-01,1993,9,3,SPI_3,-0.1965744077217161,z_score,monthly,Climate,NASA POWER / derived,False
 1993-10-01,1993,10,4,SPI_3,0.5803168617016092,z_score,monthly,Climate,NASA POWER / derived,False
-1993-11-01,1993,11,4,SPI_3,0.53440017375449,z_score,monthly,Climate,NASA POWER / derived,False
+1993-11-01,1993,11,4,SPI_3,0.5344001737544899,z_score,monthly,Climate,NASA POWER / derived,False
 1993-12-01,1993,12,4,SPI_3,0.3159850936816842,z_score,monthly,Climate,NASA POWER / derived,False
 1994-01-01,1994,1,1,SPI_3,0.4156326387233326,z_score,monthly,Climate,NASA POWER / derived,False
 1994-02-01,1994,2,1,SPI_3,0.2974312078964684,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3351,7 +3356,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1994-08-01,1994,8,3,SPI_3,0.0860973116128151,z_score,monthly,Climate,NASA POWER / derived,False
 1994-09-01,1994,9,3,SPI_3,-0.6119996651120739,z_score,monthly,Climate,NASA POWER / derived,False
 1994-10-01,1994,10,4,SPI_3,-0.9951786255721912,z_score,monthly,Climate,NASA POWER / derived,False
-1994-11-01,1994,11,4,SPI_3,-0.7193089281239251,z_score,monthly,Climate,NASA POWER / derived,False
+1994-11-01,1994,11,4,SPI_3,-0.719308928123925,z_score,monthly,Climate,NASA POWER / derived,False
 1994-12-01,1994,12,4,SPI_3,-1.426196175552656,z_score,monthly,Climate,NASA POWER / derived,False
 1995-01-01,1995,1,1,SPI_3,-1.8224163193083944,z_score,monthly,Climate,NASA POWER / derived,False
 1995-02-01,1995,2,1,SPI_3,-1.432355649574577,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3375,7 +3380,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1996-08-01,1996,8,3,SPI_3,0.5150405781637224,z_score,monthly,Climate,NASA POWER / derived,False
 1996-09-01,1996,9,3,SPI_3,0.3778172234092872,z_score,monthly,Climate,NASA POWER / derived,False
 1996-10-01,1996,10,4,SPI_3,-1.0364344291406182,z_score,monthly,Climate,NASA POWER / derived,False
-1996-11-01,1996,11,4,SPI_3,-0.4370819904332383,z_score,monthly,Climate,NASA POWER / derived,False
+1996-11-01,1996,11,4,SPI_3,-0.4370819904332382,z_score,monthly,Climate,NASA POWER / derived,False
 1996-12-01,1996,12,4,SPI_3,-0.1267725544583607,z_score,monthly,Climate,NASA POWER / derived,False
 1997-01-01,1997,1,1,SPI_3,0.6187558329275882,z_score,monthly,Climate,NASA POWER / derived,False
 1997-02-01,1997,2,1,SPI_3,0.4594031315866314,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3411,7 +3416,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 1999-08-01,1999,8,3,SPI_3,0.5227068675889806,z_score,monthly,Climate,NASA POWER / derived,False
 1999-09-01,1999,9,3,SPI_3,-0.124949153007672,z_score,monthly,Climate,NASA POWER / derived,False
 1999-10-01,1999,10,4,SPI_3,-0.4701577081020079,z_score,monthly,Climate,NASA POWER / derived,False
-1999-11-01,1999,11,4,SPI_3,0.0454354960398009,z_score,monthly,Climate,NASA POWER / derived,False
+1999-11-01,1999,11,4,SPI_3,0.045435496039801,z_score,monthly,Climate,NASA POWER / derived,False
 1999-12-01,1999,12,4,SPI_3,0.4502228229092135,z_score,monthly,Climate,NASA POWER / derived,False
 2000-01-01,2000,1,1,SPI_3,0.2928935457295321,z_score,monthly,Climate,NASA POWER / derived,False
 2000-02-01,2000,2,1,SPI_3,0.5209459752191018,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3423,7 +3428,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2000-08-01,2000,8,3,SPI_3,-0.1435770851977267,z_score,monthly,Climate,NASA POWER / derived,False
 2000-09-01,2000,9,3,SPI_3,-0.5412962490195438,z_score,monthly,Climate,NASA POWER / derived,False
 2000-10-01,2000,10,4,SPI_3,0.0901243219055245,z_score,monthly,Climate,NASA POWER / derived,False
-2000-11-01,2000,11,4,SPI_3,-0.4832135501697776,z_score,monthly,Climate,NASA POWER / derived,False
+2000-11-01,2000,11,4,SPI_3,-0.4832135501697775,z_score,monthly,Climate,NASA POWER / derived,False
 2000-12-01,2000,12,4,SPI_3,-0.6747846524442531,z_score,monthly,Climate,NASA POWER / derived,False
 2001-01-01,2001,1,1,SPI_3,-0.9209875826946666,z_score,monthly,Climate,NASA POWER / derived,False
 2001-02-01,2001,2,1,SPI_3,-0.684774764135174,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3495,7 +3500,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2006-08-01,2006,8,3,SPI_3,-0.018467955611313,z_score,monthly,Climate,NASA POWER / derived,False
 2006-09-01,2006,9,3,SPI_3,0.2289790432067609,z_score,monthly,Climate,NASA POWER / derived,False
 2006-10-01,2006,10,4,SPI_3,1.076016388881725,z_score,monthly,Climate,NASA POWER / derived,False
-2006-11-01,2006,11,4,SPI_3,0.8560332190467221,z_score,monthly,Climate,NASA POWER / derived,False
+2006-11-01,2006,11,4,SPI_3,0.8560332190467219,z_score,monthly,Climate,NASA POWER / derived,False
 2006-12-01,2006,12,4,SPI_3,0.685122177457659,z_score,monthly,Climate,NASA POWER / derived,False
 2007-01-01,2007,1,1,SPI_3,-0.0096801856820249,z_score,monthly,Climate,NASA POWER / derived,False
 2007-02-01,2007,2,1,SPI_3,-0.4374325811433427,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3507,7 +3512,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2007-08-01,2007,8,3,SPI_3,-0.3356402326357482,z_score,monthly,Climate,NASA POWER / derived,False
 2007-09-01,2007,9,3,SPI_3,-0.5347794961153861,z_score,monthly,Climate,NASA POWER / derived,False
 2007-10-01,2007,10,4,SPI_3,1.0038895073014156,z_score,monthly,Climate,NASA POWER / derived,False
-2007-11-01,2007,11,4,SPI_3,1.4668044879322282,z_score,monthly,Climate,NASA POWER / derived,False
+2007-11-01,2007,11,4,SPI_3,1.4668044879322284,z_score,monthly,Climate,NASA POWER / derived,False
 2007-12-01,2007,12,4,SPI_3,1.433948941130817,z_score,monthly,Climate,NASA POWER / derived,False
 2008-01-01,2008,1,1,SPI_3,1.2782990768207374,z_score,monthly,Climate,NASA POWER / derived,False
 2008-02-01,2008,2,1,SPI_3,1.2065858660501516,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3555,7 +3560,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2011-08-01,2011,8,3,SPI_3,-0.3751462566278116,z_score,monthly,Climate,NASA POWER / derived,False
 2011-09-01,2011,9,3,SPI_3,0.0636023434885025,z_score,monthly,Climate,NASA POWER / derived,False
 2011-10-01,2011,10,4,SPI_3,-0.5732767243242274,z_score,monthly,Climate,NASA POWER / derived,False
-2011-11-01,2011,11,4,SPI_3,-0.5899108077498346,z_score,monthly,Climate,NASA POWER / derived,False
+2011-11-01,2011,11,4,SPI_3,-0.5899108077498345,z_score,monthly,Climate,NASA POWER / derived,False
 2011-12-01,2011,12,4,SPI_3,0.0018777413977774,z_score,monthly,Climate,NASA POWER / derived,False
 2012-01-01,2012,1,1,SPI_3,0.3205293502573947,z_score,monthly,Climate,NASA POWER / derived,False
 2012-02-01,2012,2,1,SPI_3,0.691336091277704,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3567,7 +3572,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2012-08-01,2012,8,3,SPI_3,0.4273731834002226,z_score,monthly,Climate,NASA POWER / derived,False
 2012-09-01,2012,9,3,SPI_3,-0.0419966655823862,z_score,monthly,Climate,NASA POWER / derived,False
 2012-10-01,2012,10,4,SPI_3,-0.5877187709032157,z_score,monthly,Climate,NASA POWER / derived,False
-2012-11-01,2012,11,4,SPI_3,-0.3110062824015926,z_score,monthly,Climate,NASA POWER / derived,False
+2012-11-01,2012,11,4,SPI_3,-0.3110062824015925,z_score,monthly,Climate,NASA POWER / derived,False
 2012-12-01,2012,12,4,SPI_3,0.0582996162685447,z_score,monthly,Climate,NASA POWER / derived,False
 2013-01-01,2013,1,1,SPI_3,-0.2266806314370171,z_score,monthly,Climate,NASA POWER / derived,False
 2013-02-01,2013,2,1,SPI_3,-0.7732425627513964,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3579,7 +3584,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2013-08-01,2013,8,3,SPI_3,-0.3224047114408465,z_score,monthly,Climate,NASA POWER / derived,False
 2013-09-01,2013,9,3,SPI_3,0.6288151372077354,z_score,monthly,Climate,NASA POWER / derived,False
 2013-10-01,2013,10,4,SPI_3,-0.2110190174206324,z_score,monthly,Climate,NASA POWER / derived,False
-2013-11-01,2013,11,4,SPI_3,-0.4001353473354386,z_score,monthly,Climate,NASA POWER / derived,False
+2013-11-01,2013,11,4,SPI_3,-0.4001353473354385,z_score,monthly,Climate,NASA POWER / derived,False
 2013-12-01,2013,12,4,SPI_3,1.3104689702405377,z_score,monthly,Climate,NASA POWER / derived,False
 2014-01-01,2014,1,1,SPI_3,0.970566247964781,z_score,monthly,Climate,NASA POWER / derived,False
 2014-02-01,2014,2,1,SPI_3,0.944798918577984,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3591,7 +3596,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2014-08-01,2014,8,3,SPI_3,-0.0297762719425667,z_score,monthly,Climate,NASA POWER / derived,False
 2014-09-01,2014,9,3,SPI_3,0.1696396658009317,z_score,monthly,Climate,NASA POWER / derived,False
 2014-10-01,2014,10,4,SPI_3,0.3111551148885381,z_score,monthly,Climate,NASA POWER / derived,False
-2014-11-01,2014,11,4,SPI_3,0.0240131770646271,z_score,monthly,Climate,NASA POWER / derived,False
+2014-11-01,2014,11,4,SPI_3,0.0240131770646272,z_score,monthly,Climate,NASA POWER / derived,False
 2014-12-01,2014,12,4,SPI_3,0.1516096393749401,z_score,monthly,Climate,NASA POWER / derived,False
 2015-01-01,2015,1,1,SPI_3,-0.0324542816614293,z_score,monthly,Climate,NASA POWER / derived,False
 2015-02-01,2015,2,1,SPI_3,-0.3804182560359309,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3603,7 +3608,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2015-08-01,2015,8,3,SPI_3,0.2519620173109909,z_score,monthly,Climate,NASA POWER / derived,False
 2015-09-01,2015,9,3,SPI_3,-0.3650093269254008,z_score,monthly,Climate,NASA POWER / derived,False
 2015-10-01,2015,10,4,SPI_3,-0.6042649393167128,z_score,monthly,Climate,NASA POWER / derived,False
-2015-11-01,2015,11,4,SPI_3,-0.724454241153484,z_score,monthly,Climate,NASA POWER / derived,False
+2015-11-01,2015,11,4,SPI_3,-0.7244542411534838,z_score,monthly,Climate,NASA POWER / derived,False
 2015-12-01,2015,12,4,SPI_3,-0.0098818582225408,z_score,monthly,Climate,NASA POWER / derived,False
 2016-01-01,2016,1,1,SPI_3,0.8701502630002867,z_score,monthly,Climate,NASA POWER / derived,False
 2016-02-01,2016,2,1,SPI_3,0.8866301949994675,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3627,7 +3632,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2017-08-01,2017,8,3,SPI_3,-0.3967807261494239,z_score,monthly,Climate,NASA POWER / derived,False
 2017-09-01,2017,9,3,SPI_3,-0.3466044425206075,z_score,monthly,Climate,NASA POWER / derived,False
 2017-10-01,2017,10,4,SPI_3,0.0837680483053872,z_score,monthly,Climate,NASA POWER / derived,False
-2017-11-01,2017,11,4,SPI_3,-0.1622429553685968,z_score,monthly,Climate,NASA POWER / derived,False
+2017-11-01,2017,11,4,SPI_3,-0.1622429553685967,z_score,monthly,Climate,NASA POWER / derived,False
 2017-12-01,2017,12,4,SPI_3,0.4802807117495146,z_score,monthly,Climate,NASA POWER / derived,False
 2018-01-01,2018,1,1,SPI_3,-0.3224626218201073,z_score,monthly,Climate,NASA POWER / derived,False
 2018-02-01,2018,2,1,SPI_3,-0.2559224113093996,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3639,7 +3644,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2018-08-01,2018,8,3,SPI_3,0.5934214336480337,z_score,monthly,Climate,NASA POWER / derived,False
 2018-09-01,2018,9,3,SPI_3,0.1900465138064251,z_score,monthly,Climate,NASA POWER / derived,False
 2018-10-01,2018,10,4,SPI_3,0.8620102715441564,z_score,monthly,Climate,NASA POWER / derived,False
-2018-11-01,2018,11,4,SPI_3,-0.1241065261602974,z_score,monthly,Climate,NASA POWER / derived,False
+2018-11-01,2018,11,4,SPI_3,-0.1241065261602973,z_score,monthly,Climate,NASA POWER / derived,False
 2018-12-01,2018,12,4,SPI_3,-0.0578060019373024,z_score,monthly,Climate,NASA POWER / derived,False
 2019-01-01,2019,1,1,SPI_3,-1.0224787603652832,z_score,monthly,Climate,NASA POWER / derived,False
 2019-02-01,2019,2,1,SPI_3,-1.1405028664735009,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3651,7 +3656,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2019-08-01,2019,8,3,SPI_3,-0.5829652704945111,z_score,monthly,Climate,NASA POWER / derived,False
 2019-09-01,2019,9,3,SPI_3,-0.9793813347084408,z_score,monthly,Climate,NASA POWER / derived,False
 2019-10-01,2019,10,4,SPI_3,-0.7390897955468257,z_score,monthly,Climate,NASA POWER / derived,False
-2019-11-01,2019,11,4,SPI_3,-0.9028257908720194,z_score,monthly,Climate,NASA POWER / derived,False
+2019-11-01,2019,11,4,SPI_3,-0.9028257908720192,z_score,monthly,Climate,NASA POWER / derived,False
 2019-12-01,2019,12,4,SPI_3,-0.1595477334675257,z_score,monthly,Climate,NASA POWER / derived,False
 2020-01-01,2020,1,1,SPI_3,-0.4284578835917874,z_score,monthly,Climate,NASA POWER / derived,False
 2020-02-01,2020,2,1,SPI_3,0.2770211083266506,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3675,7 +3680,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2021-08-01,2021,8,3,SPI_3,-0.3435572263207865,z_score,monthly,Climate,NASA POWER / derived,False
 2021-09-01,2021,9,3,SPI_3,-0.4452106575535448,z_score,monthly,Climate,NASA POWER / derived,False
 2021-10-01,2021,10,4,SPI_3,0.7548774018547353,z_score,monthly,Climate,NASA POWER / derived,False
-2021-11-01,2021,11,4,SPI_3,0.1628925293955638,z_score,monthly,Climate,NASA POWER / derived,False
+2021-11-01,2021,11,4,SPI_3,0.1628925293955639,z_score,monthly,Climate,NASA POWER / derived,False
 2021-12-01,2021,12,4,SPI_3,-0.3985840696978895,z_score,monthly,Climate,NASA POWER / derived,False
 2022-01-01,2022,1,1,SPI_3,0.3975141234739123,z_score,monthly,Climate,NASA POWER / derived,False
 2022-02-01,2022,2,1,SPI_3,0.8051145777821498,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3687,7 +3692,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2022-08-01,2022,8,3,SPI_3,0.0159759262822507,z_score,monthly,Climate,NASA POWER / derived,False
 2022-09-01,2022,9,3,SPI_3,-0.57673939256814,z_score,monthly,Climate,NASA POWER / derived,False
 2022-10-01,2022,10,4,SPI_3,0.5472023590456375,z_score,monthly,Climate,NASA POWER / derived,False
-2022-11-01,2022,11,4,SPI_3,0.5457680596731729,z_score,monthly,Climate,NASA POWER / derived,False
+2022-11-01,2022,11,4,SPI_3,0.5457680596731731,z_score,monthly,Climate,NASA POWER / derived,False
 2022-12-01,2022,12,4,SPI_3,0.7623922207311791,z_score,monthly,Climate,NASA POWER / derived,False
 2023-01-01,2023,1,1,SPI_3,0.7445706488543113,z_score,monthly,Climate,NASA POWER / derived,False
 2023-02-01,2023,2,1,SPI_3,0.4284954870685248,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3711,7 +3716,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2024-08-01,2024,8,3,SPI_3,-0.415325691322489,z_score,monthly,Climate,NASA POWER / derived,False
 2024-09-01,2024,9,3,SPI_3,0.0870730007482629,z_score,monthly,Climate,NASA POWER / derived,False
 2024-10-01,2024,10,4,SPI_3,-0.7546898951090072,z_score,monthly,Climate,NASA POWER / derived,False
-2024-11-01,2024,11,4,SPI_3,-0.6411825279928399,z_score,monthly,Climate,NASA POWER / derived,False
+2024-11-01,2024,11,4,SPI_3,-0.6411825279928398,z_score,monthly,Climate,NASA POWER / derived,False
 2024-12-01,2024,12,4,SPI_3,-0.1718162193441084,z_score,monthly,Climate,NASA POWER / derived,False
 2025-01-01,2025,1,1,SPI_3,0.2948392059076817,z_score,monthly,Climate,NASA POWER / derived,False
 2025-02-01,2025,2,1,SPI_3,0.883357811938002,z_score,monthly,Climate,NASA POWER / derived,False
@@ -3734,6 +3739,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,SPI_3,1.261754039187239,z_score,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,SPI_3,0.1858353260777651,z_score,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,SPI_3,0.6630787024697548,z_score,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,SPI_3,0.7337199756354699,z_score,monthly,Climate,NASA POWER / derived,False
 1981-01-01,1981,1,1,TEMPERATURE,23.936838709677417,celsius,monthly,Climate,NASA POWER / derived,False
 1981-02-01,1981,2,1,TEMPERATURE,23.761000000000003,celsius,monthly,Climate,NASA POWER / derived,False
 1981-03-01,1981,3,1,TEMPERATURE,22.125096774193548,celsius,monthly,Climate,NASA POWER / derived,False
@@ -4283,6 +4289,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,TEMPERATURE,16.902483870967743,celsius,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,TEMPERATURE,18.892193548387095,celsius,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,TEMPERATURE,21.86756666666667,celsius,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,TEMPERATURE,24.92693548387097,celsius,monthly,Climate,NASA POWER / derived,False
 1981-01-01,1981,1,1,TEMP_ANOMALY,-0.3468870967741949,celsius,monthly,Climate,NASA POWER / derived,False
 1981-02-01,1981,2,1,TEMP_ANOMALY,-0.0448250410509029,celsius,monthly,Climate,NASA POWER / derived,False
 1981-03-01,1981,3,1,TEMP_ANOMALY,-1.0583989247311822,celsius,monthly,Climate,NASA POWER / derived,False
@@ -4832,6 +4839,7 @@ date,year,month,quarter,indicator,value,unit,frequency,category,source,is_foreca
 2026-07-01,2026,7,3,TEMP_ANOMALY,1.4130473118279574,celsius,monthly,Climate,NASA POWER / derived,False
 2026-08-01,2026,8,3,TEMP_ANOMALY,1.1313430107526885,celsius,monthly,Climate,NASA POWER / derived,False
 2026-09-01,2026,9,3,TEMP_ANOMALY,0.6502355555555555,celsius,monthly,Climate,NASA POWER / derived,False
+2026-10-01,2026,10,4,TEMP_ANOMALY,1.1592989247311831,celsius,monthly,Climate,NASA POWER / derived,False
 2020-01-01,2020,1,1,TOTAL_DEBT,96.5,nad_billion,annual,Finance,Ministry of Finance / IMF,False
 2021-01-01,2021,1,1,TOTAL_DEBT,115.3,nad_billion,annual,Finance,Ministry of Finance / IMF,False
 2022-01-01,2022,1,1,TOTAL_DEBT,132.8,nad_billion,annual,Finance,Ministry of Finance / IMF,False
